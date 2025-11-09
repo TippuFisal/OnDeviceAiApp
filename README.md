@@ -1,4 +1,4 @@
-# DeviceAI - On-Device AI Text Rewriter
+# DeviceAI - On-Device AI App
 
 A powerful Android application that leverages Google's ML Kit to perform intelligent text rewriting directly on your device - no internet connection required!
 
@@ -56,13 +56,6 @@ A powerful Android application that leverages Google's ML Kit to perform intelli
 3. Build and run on your device
 4. Start rewriting text instantly!
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
-
-## Contributing
-
-Contributions are welcome! Feel free to submit pull requests or open issues.
 
 ---
 
